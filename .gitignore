@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Local configuration
+.env
+.env.*
+!.env.example
+
+# Runtime state & evidence
+state.json
+output/
+workspace/
+*_results.json
+*_test.json
+@AutomationLog.txt
+
+# Temporary files and test caches
+*.tmp
+.pytest_cache/
+.coverage
+
+# Build artifacts
+dist/
+build/
+*.egg-info/
+
+# Backups
+*.bak
+*.offline.bak
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.PWI
+*.pwi

@@ -1,0 +1,7 @@
+# The local server imports MCPServer from mcp.server.mcpserver; 2.3.0 is verified.
+mcp==2.3.0
+pywin32
+pillow
+numpy
+rapidocr_onnxruntime
+uiautomation
